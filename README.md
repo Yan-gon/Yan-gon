@@ -53,8 +53,10 @@ Sistema web para organizar e acompanhar o fluxo de devoluções, com separação
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Yan-gon&show_icons=true&theme=radical&hide_border=true&bg_color=211635&title_color=f5a3be&icon_color=f58b70&text_color=ffffff" alt="Estatísticas do GitHub de Yan" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yan-gon&layout=compact&theme=radical&hide_border=true&bg_color=211635&title_color=f5a3be&text_color=ffffff" alt="Linguagens mais usadas nos repositórios públicos" />
+<a href="https://github.com/Yan-gon?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yan-gon&theme=radical" alt="Estatísticas públicas do GitHub" /></a>
+<a href="https://github.com/Yan-gon?tab=repositories"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yan-gon&theme=radical" alt="Linguagens por repositório público" /></a>
+
+<img width="99%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yan-gon&theme=radical" alt="Histórico de atividades públicas" />
 
 <img src="https://streak-stats.demolab.com?user=Yan-gon&theme=radical&hide_border=true&background=211635&ring=f58b70&fire=f58b70&currStreakLabel=f5a3be" alt="Sequência de contribuições no GitHub" />
 
